@@ -1,0 +1,56 @@
+# --- Patient data: never commit ---
+/data/
+/dataset/
+/outputs/
+/results/
+/predictions/
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.png
+*.PNG
+*.tif
+*.tiff
+*.bmp
+*.npy
+*.npz
+*.h5
+*.csv
+*.xlsx
+
+# Only non-patient figures may go here
+!/assets/*.png
+
+# --- Documents that contain patient photographs ---
+*.pdf
+*.docx
+
+# --- Model weights (publish through GitHub Releases, if approved) ---
+*.pth
+*.pt
+*.ckpt
+*.onnx
+/checkpoints/
+
+# --- Experiment logs ---
+/runs/
+/wandb/
+*.log
+
+# --- Secrets ---
+.env
+*.key
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# --- Editors and OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
